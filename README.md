@@ -6,7 +6,7 @@ This repo documents my experience using Claude as a job search and application a
 
 ## How My Journey Began
 
-Job hunting has always been a grind. Even with solid experience and marketable skills, finding a new role turns into a time-consuming numbers game: writing cover letters, wading through poorly matched listings on job boards that rarely favor the candidate, and filling out repetitive applications. For years, a resume was at least a static asset meant for a human reviewer. Then came automated keyword filtering and ranking systems—and with AI, those tools are now on steroids.
+Job hunting has always been a grind. Even with solid experience and marketable skills, finding a new role turns into a time-consuming numbers game: writing cover letters, wading through poorly matched listings on job boards that rarely favor the candidate, and filling out repetitive applications. For years, a resume was at least a static asset meant for a human reviewer. Then came automated keyword filtering and ranking systems—and with AI, those tools are now on steroids; a static resume is now often ineffective for many roles/companies.
 
 It eventually became clear that competing in the modern job market means adopting automation on the candidate side, too. If employers use AI to manage application volume, it stands to reason that job seekers should use technology to keep up.
 
@@ -21,7 +21,7 @@ I started by creating a dedicated **Claude Project**, which offered two features
 
 Beyond those basics, I knew very little about Claude or the practical quirks of large language models. I assumed I could simply prompt Claude to write or tailor a resume and get a usable result. I assumed it understood foundational resume conventions, like sticking to one page, and that it could summarize my background coherently. All of those assumptions turned out to be wrong.
 
-## My First Project and Its Pitfalls
+## My Resume Revision Project and Its Pitfalls
 
 Claude Projects let you define persistent instructions that load at the start of every new chat. My first prompt was pretty standard:
 
@@ -85,3 +85,13 @@ Content was much harder to rein in. I still wanted Claude to tailor wording to e
 By this point I had already generated plenty of resumes, and their contents were still sitting in Claude's memory. To build my initial approved lists, I had Claude export all known skills and experience bullets into a spreadsheet so I could review them line by line. I started with the Core Skills—picking the strongest phrasing for each item and placing it under a clean category—then did the same for every experience bullet.
 
 Auditing old resumes took real effort, but the payoff was immediate. I no longer have to hunt for awkward grammar in my experience bullets, category mismatches are rare, and Claude has stopped fabricating my background. Instead, it pulls strictly from verified material—and asks when it suspects I have a relevant skill that isn't captured yet.
+
+
+## Concerning Coverletters
+
+The lessons learned and the path toward correcting Claude errors was largely the same with coverletters:
+
+1. **Formatting should involve hard definitions** There is no need to have variant formatting across coverletters.
+2. **Lock down bullet titles/paragraphs** Selection should be confined to approved bullet lists.
+3. **Require permission to add new material** New bullet phrasing/material is fine but only with explicit approval.
+4. **Keep opening and closing summaries flexible** Claude should have the freedom to cater these sections closely to the job/employer at hand.
