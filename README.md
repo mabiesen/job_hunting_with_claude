@@ -91,7 +91,7 @@ Auditing old resumes took real effort, but the payoff was immediate. I no longer
 
 The lessons learned and the path toward correcting Claude errors was largely the same with coverletters:
 
-1. **Formatting should involve hard definitions** There is no need to have variant formatting across coverletters.
-2. **Lock down bullet titles/paragraphs** Selection should be confined to approved bullet lists.
-3. **Require permission to add new material** New bullet phrasing/material is fine but only with explicit approval.
-4. **Keep opening and closing summaries flexible** Claude should have the freedom to cater these sections closely to the job/employer at hand.
+1. **Formatting should involve hard definitions.** There is no need to have variant formatting across coverletters.
+2. **Lock down bullet titles/paragraphs.** Selection should be confined to approved bullet lists.
+3. **Require permission to add new material.** New bullet phrasing/material is fine but only with explicit approval.
+4. **Keep opening and closing summaries flexible.** Claude should have the freedom to cater these sections closely to the job/employer at hand.
