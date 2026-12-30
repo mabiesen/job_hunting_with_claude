@@ -46,8 +46,7 @@ used = sum(f.wrap(doc.width, doc.height)[1] + f.getSpaceBefore() + f.getSpaceAft
 print("used", round(used), "avail", round(doc.height))
 doc.build(S)
 
-# Plain-text copy for application text boxes (labels in UPPER CASE, no bold)
-with open(f"Matthew_Biesen_Coverletter-{COMPANY}.txt", "w", encoding="utf-8") as f:
-    f.write("\n\n".join([DATE, "Dear Hiring Manager,", INTRO] +
-                        [f"{a.upper()}: {b}" for a, b in ROWS] +
-                        [CLOSE, "Sincerely,\nMatthew A. Biesen"]) + "\n")
+# Plain-text copy for application text boxes (labels in UPPER CASE, no bold). Printed only, never saved as a file.
+print("\n\n".join([DATE, "Dear Hiring Manager,", INTRO] +
+                  [f"{a.upper()}: {b}" for a, b in ROWS] +
+                  [CLOSE, "Sincerely,\nMatthew A. Biesen"]))

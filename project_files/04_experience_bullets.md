@@ -145,6 +145,7 @@ Invoices and vendors
 
 Automation, training and documentation
 - Built a centralized Access/VBA database consolidating multi-system data, reducing errors and manual effort.
+- Automated project accrual preparation with VBA macros, reducing manual work and errors.
 - Streamlined recurring processes with VBA and advanced Excel techniques, saving approximately 20 hours per month.
 - Built an Excel help workbook of macros that coworkers used to streamline their own processes.
 - Trained non-technical staff on advanced Excel, Access, and VBA.

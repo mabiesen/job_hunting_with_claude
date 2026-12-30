@@ -1,5 +1,5 @@
 # 02 — Formatting
-Working scripts: `resume_template_base.py` and `coverletter_template_base.py` in this folder (Python + reportlab).
+Layout reference: `resume_reference.py`. Blank starting scripts: `resume_template_base.py` and `coverletter_template_base.py`. All are in this folder (Python + reportlab).
 
 ## Resume
 - PDF, exactly one page, page filled, body 10.5–12 pt (default 10.5 pt, Helvetica).
@@ -20,6 +20,7 @@ Working scripts: `resume_template_base.py` and `coverletter_template_base.py` in
 
 ### Certifications & Education
 - Bachelor of Science (Cum Laude), 3.57 GPA — Bradley University, Peoria, IL | May 2010
+- Whenever education takes two lines, the second line is indented.
 - Major: Philosophy & Psychology | Minor: Business Management (always indented 14 pt under the degree line: `ParagraphStyle("mi",parent=body,leftIndent=14)`)
 - CompTIA A+ (May 2026) | Google IT Support Professional Certificate (June 2026)
 
