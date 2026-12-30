@@ -1,4 +1,4 @@
-## My Resume Revision Project and Its Pitfalls
+# My Resume Revision Project and Its Pitfalls
 
 Claude Projects let you define persistent instructions that load at the start of every new chat. My first prompt was pretty standard:
 
@@ -16,23 +16,23 @@ Workflow:
 
 With those instructions in place, my workflow was simple: open a new chat in the project, paste a job description, and wait for Claude to generate a resume.
 
-### Formatting Issues
+## Formatting Issues
 
 It quickly became clear that Claude had no real instinct for what a clean resume looks like. Early outputs ran under a page with unindented bullets, inconsistent font sizes, and awkward title taglines at the top (e.g., `"Technical Support | Software Support | Helpdesk"`). Even with a reference resume uploaded as a template, Claude kept making its own aesthetic choices.
 
-### False Claims
+## False Claims
 
 Far worse than the formatting, Claude routinely fabricated details to match job descriptions. It stretched my years of experience, claimed professional expertise I didn't have, and occasionally misattributed skills from one employer to another.
 
-### Writing Quality
+## Writing Quality
 
 To hit every keyword in a job description, Claude often jammed unrelated concepts together. Sometimes that meant run-on sentences overloaded with "and"; other times it produced awkward core skill labels with unnatural ampersands (like `"Operating Systems & Customer Service"`). It also leaned so heavily on semicolons inside experience bullets that I eventually had to ban them outright. Overall, the phrasing frequently felt stilted—not the way a fluent professional actually writes.
 
-## Revising Project Guidelines
+# Revising Project Guidelines
 
 Claude clearly wasn't ready to produce strong resumes without guardrails. To make it reliable, I had to spell out my preferences much more explicitly. Some of that happened organically during resume reviews in chat, and some of it went directly into the project instructions.
 
-### Formatting
+## Formatting
 
 Formatting was the easiest first win. I introduced a baseline set of hard rules:
 
@@ -50,7 +50,7 @@ That baseline wasn't exhaustive, but it was enough to stop the worst inconsisten
 
 Claude still makes the occasional minor indentation quirk in the education section, but formatting is largely solved. Any remaining slips are quick to fix—and subtle enough that they rarely stand out.
 
-### Content
+## Content
 
 Content was much harder to rein in. I still wanted Claude to tailor wording to each job description, but without introducing grammar issues, awkward skill groupings, or outright fabrications. I eventually landed on a four-part strategy:
 
@@ -64,7 +64,7 @@ By this point I had already generated plenty of resumes, and their contents were
 Auditing old resumes took real effort, but the payoff was immediate. I no longer have to hunt for awkward grammar in my experience bullets, category mismatches are rare, and Claude has stopped fabricating my background. Instead, it pulls strictly from verified material—and asks when it suspects I have a relevant skill that isn't captured yet.
 
 
-## Concerning Coverletters
+# Concerning Coverletters
 
 The lessons learned and the path toward correcting Claude errors was largely the same with coverletters:
 
