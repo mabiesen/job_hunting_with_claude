@@ -14,6 +14,7 @@ Private details have been replaced with `[ALL_CAPS]` placeholders, such as `[PHO
 | 05_candidate_facts.md | Outline of the fact sheet Claude checks claims against (details removed) |
 | 06_job_search_criteria.md | Location, pay, freshness and role priorities for job searches |
 | 07_resume_summaries.md | Summary structure, guardrails and pre-delivery check |
+| 08_coverletter_bullets.md | Approved cover letter bullets |
 | resume_template_base.py | Working resume generator (Python + reportlab) |
 | coverletter_template_base.py | Working cover letter generator; prints a plain-text copy |
 | resume_reference.py | A complete example resume, used as the layout reference |
