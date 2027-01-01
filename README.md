@@ -26,7 +26,7 @@ Beyond those basics, I knew very little about Claude or the practical quirks of 
 Two goals had to be accomplished in order for my job application pipeline to be ideally automated:
 
 1. **[Resume and Coverletter Revision](./RESUME_AND_COVERLETTER.md)** - Given a job description, I wanted resumes and coverletters to be automatically created/revised
-2. **Job Search and Skills/Criteria Matching** - The search for jobs and their validation against my skills, experience and additional employment criteria must automated.
+2. **[Job Search and Skills/Criteria Matching](./JOB_SEARCH.md)** - The search for jobs and their validation against my skills, experience and additional employment criteria must be automated.
 
 I chose to pursue resume and coverletter modification first, which turned out to be the best choice.  The experience and skills elucidated in this process provided a great base that would allow Claude to determine if future jobs were appropriate matches.
 
