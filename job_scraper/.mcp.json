@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "job-pipeline": {
+      "command": "[PATH_TO_PYTHON_EXE]",
+      "args": [
+        "[PATH_TO_SERVER_PY]"
+      ]
+    }
+  }
+}
