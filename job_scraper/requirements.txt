@@ -1,0 +1,5 @@
+mcp>=2.4,<3
+python-jobspy>=1.5
+playwright
+beautifulsoup4
+pandas
